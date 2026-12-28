@@ -1,0 +1,31 @@
+﻿Review,Cleaned_Review,Sentiment_Score,Sentiment
+This product is amazing and I absolutely love it,this product is amazing and i absolutely love it,0.8516,Positive
+The quality is excellent and delivery was very fast,the quality is excellent and delivery was very fast,0.5719,Positive
+I am very happy with this purchase,i am very happy with this purchase,0.6115,Positive
+The product is wonderful and worth the money,the product is wonderful and worth the money,0.6808,Positive
+Excellent service and great customer support,excellent service and great customer support,0.8885,Positive
+I really enjoyed using this product,i really enjoyed using this product,0.5563,Positive
+The product is good and works perfectly,the product is good and works perfectly,0.7964,Positive
+Very satisfied with the overall experience,very satisfied with the overall experience,0.4754,Positive
+This is a fantastic product,this is a fantastic product,0.5574,Positive
+I would definitely recommend this product,i would definitely recommend this product,0.6369,Positive
+The product is terrible and very disappointing,the product is terrible and very disappointing,-0.7645,Negative
+I am unhappy with the poor quality,i am unhappy with the poor quality,-0.7096,Negative
+The delivery was very late and the service was bad,the delivery was very late and the service was bad,-0.5423,Negative
+This product is useless and a waste of money,this product is useless and a waste of money,-0.6808,Negative
+Very poor experience and bad customer support,very poor experience and bad customer support,-0.6361,Negative
+I regret buying this product,i regret buying this product,-0.4215,Negative
+The quality is horrible and disappointing,the quality is horrible and disappointing,-0.7717,Negative
+I did not like this product at all,i did not like this product at all,-0.2755,Negative
+The product stopped working after one day,the product stopped working after one day,-0.2263,Negative
+Very frustrating and unpleasant experience,very frustrating and unpleasant experience,-0.762,Negative
+The product arrived yesterday,the product arrived yesterday,0.0,Neutral
+The package contains one item,the package contains one item,0.0,Neutral
+The product is available in three colors,the product is available in three colors,0.0,Neutral
+I received the order today,i received the order today,0.0,Neutral
+The product comes with a user manual,the product comes with a user manual,0.0,Neutral
+The delivery was completed this morning,the delivery was completed this morning,0.0,Neutral
+The package was delivered to my address,the package was delivered to my address,0.0,Neutral
+The product has a black color option,the product has a black color option,0.0,Neutral
+The order includes two accessories,the order includes two accessories,0.0,Neutral
+The product information is available online,the product information is available online,0.0,Neutral
