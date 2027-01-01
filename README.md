@@ -2,15 +2,14 @@
 
 ## Internship Overview
 
-This repository contains all four projects completed as part of my **Data Analytics Internship at CodeAlpha**.
+Welcome to my Data Analytics Internship Project Repository at **CodeAlpha**.
 
-The internship provided hands-on experience in data collection, data cleaning, exploratory data analysis, data visualization, and analytical techniques using Python.
+This repository contains four practical projects completed during my Data Analytics Internship. These projects helped me gain hands-on experience in web scraping, exploratory data analysis, data visualization, and sentiment analysis using Python.
 
 **Intern Name:** Falak Anilbhai Gohil  
 **Organization:** CodeAlpha  
-**Domain:** Data Analytics  
-**Internship Duration:** 1 January 2027 – 30 January 2027  
-**Tools:** Python, Google Colab, Pandas, Matplotlib, Seaborn, BeautifulSoup, DoWhy
+**Internship Domain:** Data Analytics  
+**Internship Duration:** 1 January 2027 – 30 January 2027
 
 ---
 
@@ -18,9 +17,7 @@ The internship provided hands-on experience in data collection, data cleaning, e
 
 ### Task 1: Web Scraping
 
-**Objective:** Extract structured information from a website and store it in a CSV file for further analysis.
-
-**Website:** [Books to Scrape](https://books.toscrape.com/)
+**Objective:** To collect structured information from a website using Python web scraping techniques.
 
 **Technologies Used:**
 - Python
@@ -30,19 +27,22 @@ The internship provided hands-on experience in data collection, data cleaning, e
 - Google Colab
 
 **Work Performed:**
-- Collected book information from the website.
-- Extracted book titles, prices, availability, and ratings.
+- Extracted book information from a website.
+- Collected book titles, prices, ratings, and availability.
 - Organized the extracted information into a structured dataset.
-- Performed basic data cleaning.
-- Exported the final dataset into CSV format.
+- Performed basic data processing.
+- Exported the collected information into CSV format.
 
-**Output:** `CodeAlpha_Web_Scraping.csv`
+**Deliverables:**
+- Jupyter Notebook
+- Scraped Dataset (CSV)
+- Project Report (PDF)
 
 ---
 
 ### Task 2: Exploratory Data Analysis (EDA)
 
-**Objective:** Explore and understand a dataset to identify patterns, trends, distributions, and useful insights.
+**Objective:** To explore and analyze a dataset to identify patterns, trends, distributions, and meaningful insights.
 
 **Technologies Used:**
 - Python
@@ -57,16 +57,19 @@ The internship provided hands-on experience in data collection, data cleaning, e
 - Examined dataset structure and data types.
 - Checked missing values and duplicate records.
 - Performed statistical analysis.
-- Explored relationships and patterns within the data.
-- Generated visualizations to understand the dataset.
+- Explored patterns and relationships in the data.
+- Created visualizations to understand the dataset.
 
-**Outcome:** Gained insights into the dataset through statistical exploration and visual analysis.
+**Deliverables:**
+- Jupyter Notebook
+- EDA Results (CSV)
+- Project Report (PDF)
 
 ---
 
 ### Task 3: Data Visualization
 
-**Objective:** Represent data through meaningful visualizations to communicate insights effectively.
+**Objective:** To create meaningful visualizations that communicate data insights clearly and effectively.
 
 **Technologies Used:**
 - Python
@@ -79,107 +82,122 @@ The internship provided hands-on experience in data collection, data cleaning, e
 - Prepared data for visualization.
 - Created different types of charts and graphs.
 - Analyzed trends and comparisons.
-- Used visual representations to communicate important findings.
-- Interpreted the visualizations to understand the data.
+- Presented important information through visual representations.
+- Interpreted visual results to understand the data.
 
-**Outcome:** Developed visual insights that make complex data easier to understand.
+**Deliverables:**
+- Jupyter Notebook
+- Visualization Results (CSV)
+- Project Report (PDF)
 
 ---
 
-### Task 4: Causal Analysis Using DoWhy
+### Task 4: Sentiment Analysis
 
-**Objective:** Explore causal relationships between variables using causal inference techniques.
+**Objective:** To analyze textual data and identify sentiment patterns using Python.
 
 **Technologies Used:**
 - Python
 - Pandas
-- DoWhy
 - Google Colab
+- Sentiment Analysis Techniques
 
 **Work Performed:**
-- Prepared data for causal analysis.
-- Explored causal relationships between variables.
-- Worked with causal Directed Acyclic Graphs (DAGs).
-- Applied the DoWhy causal inference framework.
-- Explored causal estimation and analysis.
+- Loaded and processed textual data.
+- Performed sentiment analysis on the dataset.
+- Analyzed sentiment categories and patterns.
+- Generated sentiment analysis results.
+- Exported the results into CSV format.
 
-**Outcome:** Gained practical understanding of causal inference and the use of DoWhy for analyzing potential cause-and-effect relationships.
-
----
-
-## Technologies & Tools
-
-| Technology | Purpose |
-|---|---|
-| Python | Programming and analysis |
-| Google Colab | Development environment |
-| Pandas | Data manipulation |
-| NumPy | Numerical operations |
-| Matplotlib | Data visualization |
-| Seaborn | Statistical visualization |
-| Requests | Website requests |
-| BeautifulSoup | Web scraping |
-| DoWhy | Causal inference |
-| GitHub | Project version control |
+**Deliverables:**
+- Jupyter Notebook
+- Sentiment Analysis Results (CSV)
+- Project Report (PDF)
 
 ---
 
 ## Repository Structure
 
+The repository contains all four completed internship projects, their Jupyter Notebooks, output datasets, and PDF reports.
+
 ```text
 CodeAlpha_Data_Analytics/
 │
-├── Task_1_Web_Scraping/
-│   ├── CodeAlpha_Task1_Web_Scraping.ipynb
-│   └── CodeAlpha_Web_Scraping.csv
+├── CodeAlpha_Task1_Web_Scraping.ipynb
+├── CodeAlpha_Task1_Web_Scraping.csv
+├── CodeAlpha_Task1_Web_Scraping_Report.pdf
 │
-├── Task_2_EDA/
-│   ├── Notebook.ipynb
-│   └── Dataset.csv
+├── CodeAlpha_Task2_EDA.ipynb
+├── CodeAlpha_Task2_EDA_Results.csv
+├── CodeAlpha_Task2_EDA_Report.pdf
 │
-├── Task_3_Data_Visualization/
-│   ├── Notebook.ipynb
-│   └── Dataset.csv
+├── CodeAlpha_Task3_Data_Visualization.ipynb
+├── CodeAlpha_Task3_Visualization_Results.csv
+├── CodeAlpha_Task3_Visualization_Report.pdf
 │
-├── Task_4_Causal_Analysis/
-│   └── 01_causal-dag-dowhy.ipynb
-│
-├── Reports/
-│
-├── Screenshots/
+├── CodeAlpha_Task4_Sentiment_Analysis.ipynb
+├── CodeAlpha_Task4_Sentiment_Analysis_Results.csv
+├── CodeAlpha_Task4_Sentiment_Report.pdf
 │
 └── README.md
 ```
 
-*Note: Replace generic notebook and dataset filenames with your actual uploaded filenames.*
+---
+
+## Technologies and Tools Used
+
+| Technology | Purpose |
+|---|---|
+| Python | Programming and data analysis |
+| Google Colab | Development environment |
+| Pandas | Data manipulation and analysis |
+| NumPy | Numerical operations |
+| Matplotlib | Data visualization |
+| Seaborn | Statistical visualization |
+| Requests | Website requests |
+| BeautifulSoup | Web scraping |
+| GitHub | Project hosting and version control |
 
 ---
 
 ## Key Learning Outcomes
 
-Through these four projects, I gained practical experience in:
+Throughout this internship, I gained practical experience in:
 
-- Collecting data from websites using web scraping.
-- Cleaning and preparing datasets.
+- Collecting data using web scraping techniques.
+- Cleaning, organizing, and processing datasets.
 - Performing exploratory data analysis.
-- Creating meaningful data visualizations.
-- Understanding causal relationships using DoWhy.
+- Creating informative data visualizations.
+- Understanding and performing sentiment analysis.
 - Working with Python libraries for data analytics.
-- Managing and documenting projects using GitHub.
+- Interpreting analytical results and identifying patterns.
+- Managing projects and maintaining code repositories using GitHub.
 
 ---
 
 ## Conclusion
 
-Successfully completed four practical projects as part of the CodeAlpha Data Analytics Internship.
+Successfully completed all four practical projects as part of the CodeAlpha Data Analytics Internship.
 
-These projects helped me strengthen my Python programming, analytical thinking, data handling, visualization, and problem-solving skills.
+This internship provided valuable hands-on experience and helped strengthen my skills in Python programming, data collection, data analysis, visualization, and sentiment analysis.
 
-I am grateful to CodeAlpha for providing this opportunity to learn and gain practical experience in the field of Data Analytics.
-
----
-
+I would like to thank **CodeAlpha** for providing this opportunity to learn, explore, and improve my technical skills through practical projects.
 
 ---
 
-**#CodeAlpha #DataAnalytics #Python #DataScience #WebScraping #EDA #DataVisualization #DoWhy #GitHub #Internship**
+
+## Internship Project Status
+
+**Status:** All 4 Tasks Completed
+
+**Organization:** CodeAlpha
+
+**Domain:** Data Analytics
+
+---
+
+### Thank You!
+
+Thank you for visiting my repository.
+
+**#CodeAlpha #DataAnalytics #Python #WebScraping #EDA #DataVisualization #SentimentAnalysis #GitHub #Internship #DataScience**
